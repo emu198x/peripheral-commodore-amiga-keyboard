@@ -60,8 +60,8 @@ No test here compares the crate with a recording from a real Amiga.
 ## Known accuracy bugs
 
 Every Emu198x chip shares one issue tracker, in the
-[emulator's repository](https://github.com/emu198x/emu198x/issues?q=is%3Aissue%20is%3Aopen%20label%3Achip%3Aperipheral-commodore-amiga-keyboard),
-where this keyboard's issues carry the `chip:peripheral-commodore-amiga-keyboard`
+[emulator's repository](https://github.com/emu198x/emu198x/issues?q=is%3Aissue%20is%3Aopen%20label%3Achip%3Acommodore-amiga-keyboard),
+where this keyboard's issues carry the `chip:commodore-amiga-keyboard`
 label. This list was last checked against it on 10 December 2026.
 
 No accuracy bugs are open against this keyboard.
